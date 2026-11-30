@@ -1,23 +1,572 @@
 {
-  "generated_at": "2026年11月30日 11:23",
+  "generated_at": "2026年11月30日 21:51",
   "items": [
     {
       "source": "Yahoo!ニュース 国内",
-      "title": "文科相 同名パーティー25年に8回",
-      "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
+      "title": "第3子に1千万円案 萩生田氏が苦言",
+      "link": "https://news.yahoo.co.jp/pickup/6604601?source=rss",
       "summary": "",
-      "date": "2026-11-30T11:11:06+09:00",
-      "date_display": "2026/11/30 11:11",
-      "sort_key": 1796004666.0
+      "date": "2026-11-30T21:31:33+09:00",
+      "date_display": "2026/11/30 21:31",
+      "sort_key": 1796041893.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "カインホア省からは、第3回模擬「子ども議会」に8名の代表者が参加する。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0hfX04wVEh0LXR1OVpXbjhIWHAwcU1PSnNpY2ppTTVZWDFjMElYUG52NHh6WF9fMnU3WjdSWmFJQzVVcXNtVzBGX1hwcGlpNU93OXFtcEZXTGFFSzJfanV0cjZyMWtRU01BbHRsLTRGNFFfQnlIcnZlSzF1UHJqdE1pRmFEZnZ6WUtDRW1oN3lhajd6SDVHS3dQbDJOSGdUQmFOU1R6dw?oc=5",
+      "summary": "カインホア省からは、第3回模擬「子ども議会」に8名の代表者が参加する。  Vietnam.vn",
+      "date": "2026-11-30T21:22:51+09:00",
+      "date_display": "2026/11/30 21:22",
+      "sort_key": 1796041371.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "富士吉田市長選 フリーアナ・三浦実夏氏が立候補を正式表明 元県議との選挙戦へ 山梨 - TVer",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Qm9WSkJtMjZjQXNuU3VhZjFFbFFvS2ZfZ2lIVlY4bTNoREg3dEdfTGhWUGZvaFZRZzVUclBya0NlYm4wbDdqTmliOA?oc=5",
+      "summary": "富士吉田市長選 フリーアナ・三浦実夏氏が立候補を正式表明 元県議との選挙戦へ 山梨  TVer",
+      "date": "2026-11-30T21:05:07+09:00",
+      "date_display": "2026/11/30 21:05",
+      "sort_key": 1796040307.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "愛知県知事選、社福法人理事の小早川氏が立候補表明 共産党が推薦へ - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JZXU5Y1BpYk5aVHI4UUJqYWxNNEFsVi1OQnVISThkdHJhNGxNZHVqT0p5Ry15aGpXTHkwXzBFOXZFclRtZ2NxV2dfTGpoMExzUjRXOHN6WGhqRHFQTTYxQjNzanU4LTA?oc=5",
+      "summary": "愛知県知事選、社福法人理事の小早川氏が立候補表明 共産党が推薦へ  朝日新聞",
+      "date": "2026-11-30T20:58:12+09:00",
+      "date_display": "2026/11/30 20:58",
+      "sort_key": 1796039892.0
     },
     {
       "source": "Google ニュース検索:知事",
-      "title": "「方向性を押し戻すしかない」――税の偏在是正に「小池百合子都知事」が総務省に「ガチ喧嘩」の着地点 - 新潮QUE",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SYjJuTFlZclljdERiNERVUGdqcTNrZ2tiMHdra19ERGVfWDBHVTQ0SkxacU9LaGhzazRhaVhLc3dHUEdXLTI4dFZJU2FJUEpy?oc=5",
-      "summary": "「方向性を押し戻すしかない」――税の偏在是正に「小池百合子都知事」が総務省に「ガチ喧嘩」の着地点  新潮QUE",
-      "date": "2026-11-30T11:02:52+09:00",
-      "date_display": "2026/11/30 11:02",
-      "sort_key": 1796004172.0
+      "title": "杉本知事のセクハラ辞任から1年 中村副知事のパワハラ事案2件は「調査継続」 石田知事が接触「調査に関係しない」 - 福井テレビ",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQTFc5cjZvbE1QXzhIRjFqLTJ1ekstanpEUkxzTjVsWDlBT19YRkY2MW5menZPVE9RSVpuY0dDaW0zaVlSOXJlbjc1RkYxemRjMXFqZHJIRlJwbzJWdnZaSGZDMUJkY0ZYM3FSZzJ6T0hud0lOYzMtWkRKaHNuMXg4bUI0ZXh6RlQyUWxoMnhkdmlQcEJhZmhBaS13czNLZkxpRDRlcDhSU0R4eG44MXVKMHJuZklNel9hc1hoSnlYSk5YUUlJc29FVHJKVUNfM0sxdTdXV3I2eWJsdF9zVVY3WE4yUFVDNjJTZGUycFZRX0xJenRrdGFrU05tdGxqU3BVQVY2a1lsYi03LWZYZlNKVTJacXh0Q0F6U1ZHWTVrX1J5S3dCZFEyUy0wTVB6TllZYk5KWVVzbV9nRkpvbjd5U3pISkVyR21pRFhQLUNVd29wTW9tUjNfaVZ3?oc=5",
+      "summary": "杉本知事のセクハラ辞任から1年 中村副知事のパワハラ事案2件は「調査継続」 石田知事が接触「調査に関係しない」  福井テレビ",
+      "date": "2026-11-30T20:53:00+09:00",
+      "date_display": "2026/11/30 20:53",
+      "sort_key": 1796039580.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6％ 山梨 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaS0wLTZROVIzWDB4cFd2cm93WkIycUhUV0JBWlJnTGxKX3FLRldvQWI2WDlycVFuel8ybkxPNzgwcFYwUWxfaW9adXhFc0xHRERLWEJCNkY4eUptZXBlS282cUVjTjlxbDF3bEcwNGo2b3NjNXk2RmdsNmdkTGwxV3VaT1VjZ25NWV9DNHR3?oc=5",
+      "summary": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6％ 山梨  Yahoo!ニュース",
+      "date": "2026-11-30T20:47:13+09:00",
+      "date_display": "2026/11/30 20:47",
+      "sort_key": 1796039233.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6% 山梨 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SUlh3c2tkUnR0bEozSE5HdUVhUVhNWDg4MnZxYl9pMnlManVoTXhVMlRlTW1zNGp0RjNWY2lsMEFsOXRLbXJ0ZFo2QzNJUnV1ZnN2aW9KMGM1Q3JvbUhIQk9BVWU?oc=5",
+      "summary": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6% 山梨  TBS NEWS DIG",
+      "date": "2026-11-30T20:46:00+09:00",
+      "date_display": "2026/11/30 20:46",
+      "sort_key": 1796039160.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6% 山梨 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00ZUxHbTRNY1AxVnZVZ1JxTEVLOHBKdGpDTmN2Y2FaU21TanFOczlfZ0g3bEpFQ3lNYWY1NEZlbjNnMHB6Z0tjdy1UQ0Q3TVNxdk1oczNWNlVMQQ?oc=5",
+      "summary": "「負担という声は多かった」 来年の知事選 一部市町村で投票時間短縮へ 午後6時〜身延町での投票はわずか2.6% 山梨  TBS NEWS DIG",
+      "date": "2026-11-30T20:46:00+09:00",
+      "date_display": "2026/11/30 20:46",
+      "sort_key": 1796039160.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "愛知県知事選挙に社会福祉法人理事の小早川氏が立候補表明 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuaWF6NWNkTXQ2ZS1URzR4bHd5Mjk0WFlzUWFCeFRUMkFkeWxVdzNnM3JEUl9GczVnMDVNcWxSeW9jSFp0Vkc5X0Vkakx3SmJfUUE4ZmJyOEU3TE1EbzZJ?oc=5",
+      "summary": "愛知県知事選挙に社会福祉法人理事の小早川氏が立候補表明  NHKニュース",
+      "date": "2026-11-30T20:42:00+09:00",
+      "date_display": "2026/11/30 20:42",
+      "sort_key": 1796038920.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "【知事選の動き】 中島克仁氏は週末に政治資金パーティー 富士急行の堀内社長の姿も 一方、各政党の動きは？ 山梨 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85bnV2U0E2OUdlSnM0RVlRSXZVcWgtSXlZcU8yRXVaVTMzUEIySjRUT2VreHBWVUwzTVczTFUxbjhLZEJvN201SnNrclpmbGZkdVF0M0diNjl6Vm9wOHVBR3VDM0I?oc=5",
+      "summary": "【知事選の動き】 中島克仁氏は週末に政治資金パーティー 富士急行の堀内社長の姿も 一方、各政党の動きは？ 山梨  TBS NEWS DIG",
+      "date": "2026-11-30T20:30:00+09:00",
+      "date_display": "2026/11/30 20:30",
+      "sort_key": 1796038200.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "福岡市長選 再選挙に参政党が新開市議を擁立｜KBCニュース - KBC九州朝日放送",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0T3RFWTdPYnNKNmdWTHZLNWxIRmx1Xy11Q2o3Zk9aX0M2SVRpNzU4UjF4Smh4VFRQQUdXSjY0cmVialFaQ0M2LUZtenRtcWpmMlJ2ZkVNRU1nZw?oc=5",
+      "summary": "福岡市長選 再選挙に参政党が新開市議を擁立｜KBCニュース  KBC九州朝日放送",
+      "date": "2026-11-30T20:29:13+09:00",
+      "date_display": "2026/11/30 20:29",
+      "sort_key": 1796038153.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "省党委員会書記であり、国会におけるラムドン省代表団団長でもあるY Thanh Ha Nie Kdam氏は、B'Lao区で有権者と面会した。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWk5DUTg3OHhPNlhyRERWYTJ3LWNqMzl0a1VpV2J2cWJwb2VkQjhRRTdGemlrMmxjeEFneE9zOHVuemJ1bkhoT1JzaDZWVUxyUExybGxzSXJ3REVsVWxnbHVJSnZlTC1UQ1BWTkpiVlVMaHMxSjdEUFJjMEtsYnRHN2ZtMndLNExNUzRvZHV0Y0d2akhpY2drZ3Z4dDBrQ3IyRUpqek9Ecjk0Q2pCUFgxOW9DRDM0QV9pSlhiMUxB?oc=5",
+      "summary": "省党委員会書記であり、国会におけるラムドン省代表団団長でもあるY Thanh Ha Nie Kdam氏は、B'Lao区で有権者と面会した。  Vietnam.vn",
+      "date": "2026-11-30T20:26:38+09:00",
+      "date_display": "2026/11/30 20:26",
+      "sort_key": 1796037998.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "ホンソン村の有権者は、人々の生活に関わる多くの問題を提起した。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDBmeWtyeHRIZkxobTIxVEREWDFnSHN4REhMb0w1Sm1tTTljVUM4TkdGY21IQVFxMWR4SEFjNEFpS2tIOWx0c25fdmhwODZ1aC1YUzJSRGdiM01TWHFkUEtDV184Y2VnWFo0am1uWVY1OWt0T2F3bXFPMFdPdUpqZ29n?oc=5",
+      "summary": "ホンソン村の有権者は、人々の生活に関わる多くの問題を提起した。  Vietnam.vn",
+      "date": "2026-11-30T20:24:35+09:00",
+      "date_display": "2026/11/30 20:24",
+      "sort_key": 1796037875.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "三次市長選、現職の福岡誠志氏が正式に立候補表明 - 中国新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NWVk1Nmc4dmwzb0tUN0YtMDhUdFlQcHJpV25iNmpTMnU0SHRxUllseHIzZVpSbU1yQ0R1WXoyR3RSc0RacjM5dWZNNGxfRWNoTjZtbksxdkxhdw?oc=5",
+      "summary": "三次市長選、現職の福岡誠志氏が正式に立候補表明  中国新聞デジタル",
+      "date": "2026-11-30T20:20:06+09:00",
+      "date_display": "2026/11/30 20:20",
+      "sort_key": 1796037606.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "県のたより12月号2面-2 - 神奈川県",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GRDJ4MjZpUG9WSlo4cy1EZGZHY2VzTUpVaXJrUzZSWG4tNGs4NjdRVEttSlZnQ0N2RnZ4dzJtTGt0X3ZuSm5tTEVldVpxTW5ZYklZS1RkSUlfdGZzTDFPVFlnaVQ?oc=5",
+      "summary": "県のたより12月号2面-2  神奈川県",
+      "date": "2026-11-30T19:54:32+09:00",
+      "date_display": "2026/11/30 19:54",
+      "sort_key": 1796036072.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "福岡市長選で立候補の男性、無効を求める異議申し出 計4件に（毎日新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQWNKbVhiM3VJM1Z1UXpsX0J5ZlhybGt5WjVBbWdSa3E0d3VJc2V5VmZhQVYwNHdISWsxMWVUUFBmVTdRUnhaZ3diUUhuS2xxUU1jdUZaQlc2Y3RoRDM1dVh5Mld4WGR3SnpPQ1VNTjlsVTM5MFJ3ZUZkemU4X2c?oc=5",
+      "summary": "福岡市長選で立候補の男性、無効を求める異議申し出 計4件に（毎日新聞）  Yahoo!ニュース",
+      "date": "2026-11-30T19:49:44+09:00",
+      "date_display": "2026/11/30 19:49",
+      "sort_key": 1796035784.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "富士吉田市長選 フリーアナ・三浦実夏氏が立候補を正式表明 元県議との選挙戦へ 山梨 - 日テレNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVQako3Y3p2YlFXNVRMVG5Wc0dqR1J6c2V5YUkzR2RpLXI2bmZ2S3BOU0dCN3pldWJsN25pcXd1N2pBNDB3b1BGa04wOFNpdDhqMnFOM0VTRDIyQS1tRHJTM191SVFaMHgwQk1BS1JRZXd4MW51MXE3TmM0TFFkRzFLUmEybUtG?oc=5",
+      "summary": "富士吉田市長選 フリーアナ・三浦実夏氏が立候補を正式表明 元県議との選挙戦へ 山梨  日テレNEWS NNN",
+      "date": "2026-11-30T19:46:00+09:00",
+      "date_display": "2026/11/30 19:46",
+      "sort_key": 1796035560.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "【市長選に女性フリーアナが立候補】「アナウンサーとして培った発信力が自分の強み」 フリーアナの三浦実夏さんが立候補表明 山梨・富士吉田市 | 山梨のニュース | ＵＴＹテレビ山梨 - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54VmYwZ1g3VUxVcFd5TU5CZ1VNb0YycWplNDFMNWVibVE4M0JZMzQzSS1KRklTbTV3aTNkaDZjMWFHZk9WNVlma3htUmZDdkVSM0RLbmhBYTFzUQ?oc=5",
+      "summary": "【市長選に女性フリーアナが立候補】「アナウンサーとして培った発信力が自分の強み」 フリーアナの三浦実夏さんが立候補表明 山梨・富士吉田市 | 山梨のニュース | ＵＴＹテレビ山梨  TBS NEWS DIG",
+      "date": "2026-11-30T19:45:00+09:00",
+      "date_display": "2026/11/30 19:45",
+      "sort_key": 1796035500.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "自民党兵庫県議団 「文書問題の説明責任を」斎藤知事に申し入れ／兵庫県（サンテレビ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82U1QtdGxlVkZ1aFZaa1kta3huMVNlWW1rUnJ0VFJTTEoxU3RjZFhhMUV1NlQzTW5hU0tKMkNZM1dkd041Mkw5cld5RDMxbENJX1JDWHMzQjBHVDNzYS0xdWhjS196M0JiZHRtUFpPR2FMeXA4N2EtMnVkaV9IUUU?oc=5",
+      "summary": "自民党兵庫県議団 「文書問題の説明責任を」斎藤知事に申し入れ／兵庫県（サンテレビ）  Yahoo!ニュース",
+      "date": "2026-11-30T19:42:00+09:00",
+      "date_display": "2026/11/30 19:42",
+      "sort_key": 1796035320.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "リニア早期開業など求め沿線自治体トップがJR東海に要望書 江崎岐阜県知事 ｢早ければいいという問題ではない｣ - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xeEx5T0Etei1VNFRoZzZ1MURzeEUzZ25IMUlYdkZZZjZWaWlLeWJqbE10SEVhd1RuWWRLaXlHT0JsYm1tODdfZ25xNzlQODdpOXg3bGplbkIyUQ?oc=5",
+      "summary": "リニア早期開業など求め沿線自治体トップがJR東海に要望書 江崎岐阜県知事 ｢早ければいいという問題ではない｣  TBS NEWS DIG",
+      "date": "2026-11-30T19:38:00+09:00",
+      "date_display": "2026/11/30 19:38",
+      "sort_key": 1796035080.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "福岡市長選の再選挙 市議の新開裕司氏が立候補表明 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13bFFqQVRxejBwM2xEUWVZNmozLVNyazFXTzhXWUFSLWRFSEFPakxFYWhyMjQ1Vk1EamhNVmlaMnJla0E2bE9GY1pSRDdsdnRNUTlIdFlKZ1JfY3NvVVZB?oc=5",
+      "summary": "福岡市長選の再選挙 市議の新開裕司氏が立候補表明  NHKニュース",
+      "date": "2026-11-30T19:28:54+09:00",
+      "date_display": "2026/11/30 19:28",
+      "sort_key": 1796034534.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "来年4月の敦賀市長選 現職の米澤光治氏が立候補表明 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9teDhaZDFwNldqQ19CNnBNQl9COGU4a2kwcF9vRXlINXBPM2RyVm9YUU8xaDJsYXlGdnBISHR6cFp5NGV3azF3TlgwQ29Ud2ZNMklzZkpCemtLRmc5a3c4?oc=5",
+      "summary": "来年4月の敦賀市長選 現職の米澤光治氏が立候補表明  NHKニュース",
+      "date": "2026-11-30T19:28:43+09:00",
+      "date_display": "2026/11/30 19:28",
+      "sort_key": 1796034523.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "国民議会が給与改革のための資金を割り当てた後、2027年も年金は増加し続けるのだろうか？ - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzVRU3lpMGdXaXFYZUtJbnpvWUx4Tm5iMzRBbWlVVnB6UUVwYWdNT0FuR0pjWjAzTzZMUTFvRHRBQVk4a2tqdU5OWHhCVjBtY3RxVERFZVlzZ2Vib1ZTeVlxS0VPU1hXQVQzdUY3ZmI2MDRDUHoyc0kwVjZ3cFNCYTItcXN6bkJ6MjBrb3FTSkMwVTVmclAxUlQzWHhzUVI5Rk43WXdYRjlHbzNneG1BRg?oc=5",
+      "summary": "国民議会が給与改革のための資金を割り当てた後、2027年も年金は増加し続けるのだろうか？  Vietnam.vn",
+      "date": "2026-11-30T19:28:23+09:00",
+      "date_display": "2026/11/30 19:28",
+      "sort_key": 1796034503.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "ダラット市ランビアン区の有権者は、土地と土地所有権証明書の発行に関して、いくつかの問題を提起している。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVdtdlZzSUZsdnNmQ2ZkX1RzVTh6SVdySlhKYk4wal9qOGpmdmVKSVEtQjBvMWYzMEZRUzJKY2oxMW5CYXhfSHZYeHR1cFdfaFR4UVF5aWdHUi1hTzNXdVlyaUVjODlDcE1BWkliQTExbU1BZzR4S0JXeTU0RFctVTlCeUpmNnJ3U2VDbC1mUkhsWmQtZUoyMnpPNGJfckpEcG4w?oc=5",
+      "summary": "ダラット市ランビアン区の有権者は、土地と土地所有権証明書の発行に関して、いくつかの問題を提起している。  Vietnam.vn",
+      "date": "2026-11-30T19:26:21+09:00",
+      "date_display": "2026/11/30 19:26",
+      "sort_key": 1796034381.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "11月30日の知事往来（広島・山口・岡山・島根・鳥取） - 中国新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NU20tbTlOWDhSRGx3REwxVDlIME1ITjM0d2ZQMlhBT3BxUWFhY2tUbXJpbmg0S2NLMzBhMHBETmM5R2xMMWhrdmVnZFNBdllJSjczNlNoMXpvUQ?oc=5",
+      "summary": "11月30日の知事往来（広島・山口・岡山・島根・鳥取）  中国新聞デジタル",
+      "date": "2026-11-30T19:17:03+09:00",
+      "date_display": "2026/11/30 19:17",
+      "sort_key": 1796033823.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "岐阜・江崎禎英知事がJR東海社長訪問 リニア早期開業や水対策を要望 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OaEExLUMwZi1ucC1YOFdRWU9STFlld19BRnFwUjFQZDlNMEZ0NVYwMG0xMjB1SFBfZXlySmhacElVVXF6TFo1a001TWlicUdSUHZsUFVGcFp2MWFXelVYYjFXemNqODBidGdpYw?oc=5",
+      "summary": "岐阜・江崎禎英知事がJR東海社長訪問 リニア早期開業や水対策を要望  日本経済新聞",
+      "date": "2026-11-30T19:04:49+09:00",
+      "date_display": "2026/11/30 19:04",
+      "sort_key": 1796033089.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "「滋賀県の方向性に沿う」知事が評価 JR湖西線「経営分離なし」に - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9seEpPTmhZT2pfaDFtRGplOHk5Y2EtNUxqWmVzUU9oekVHU0RXR2U5T0Ywd29QcUkyT2l2OHl2QWFIWnJLVnFCX0piQS1OV2R2ZmM2c1VoRWoyY2hSa2Nzcnd5Y2p3MFE?oc=5",
+      "summary": "「滋賀県の方向性に沿う」知事が評価 JR湖西線「経営分離なし」に  朝日新聞",
+      "date": "2026-11-30T19:00:00+09:00",
+      "date_display": "2026/11/30 19:00",
+      "sort_key": 1796032800.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "【知事選・宮崎の課題】路線バス縮小と災害リスク 「２つの孤立」に直面する交通網 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xYzJHT1g5R3Bha3ZiZjVOZlM3VDVON1JuQnJvdHRyNDVrdkJ4Z21RWGZsUy1wM2FRS0ZmRmczbkVydlFmZElwNUg0YVRCQUozSnAyb2FtNDhSZm1KcXZUREo2a2MyaWwwUUVoazRKUXQxRVpSQVgzSlpZM3ZCbGM?oc=5",
+      "summary": "【知事選・宮崎の課題】路線バス縮小と災害リスク 「２つの孤立」に直面する交通網  Yahoo!ニュース",
+      "date": "2026-11-30T18:54:02+09:00",
+      "date_display": "2026/11/30 18:54",
+      "sort_key": 1796032442.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "県議会定例会 一般質問初日 宮下知事 除排雪に｢万全を期す｣ - ABA青森朝日放送",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yZHZmb1ZFaXhZcWpKUUJrRC0tUzNsaTdacndLcENwNnNhYmVqUllwNjVIRUQ3VkVyQkVtX3VIRWl5T3FGQ0p2V2FaZ2o1c29yQzFjOHoxbkU?oc=5",
+      "summary": "県議会定例会 一般質問初日 宮下知事 除排雪に｢万全を期す｣  ABA青森朝日放送",
+      "date": "2026-11-30T18:45:00+09:00",
+      "date_display": "2026/11/30 18:45",
+      "sort_key": 1796031900.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "福岡知事 蔵内前議長と露骨に距離 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uVFlYYmZLalFGVkZoamM5VXVFQ3VXQkxBeV9kejZrRV9MYjh0elE5SmozZU5UQjUwdzcwSUNEdjhfSU1VRkNwTXBXTXpJbWxm?oc=5",
+      "summary": "福岡知事 蔵内前議長と露骨に距離  Yahoo!ニュース",
+      "date": "2026-11-30T18:33:12+09:00",
+      "date_display": "2026/11/30 18:33",
+      "sort_key": 1796031192.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "北海道知事選に共産系候補 党道委推薦、無所属で出馬 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pemtDYnhZTWR0b1NWeEdRTGxiWERRamd1ODB3RUhUeVFvQVB3MzZGSDJqLS1CVzN4T1RuelR2bENzNzJnVGJEOUNVcHR2cjVUTTY1UGM5MU9IN25jTUttTTBPbjd5cnFzSGN1QQ?oc=5",
+      "summary": "北海道知事選に共産系候補 党道委推薦、無所属で出馬  日本経済新聞",
+      "date": "2026-11-30T18:30:08+09:00",
+      "date_display": "2026/11/30 18:30",
+      "sort_key": 1796031008.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "福岡市長選 ”選挙無効”で新たに3件異議申し出受理 - KBC九州朝日放送",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdUlISF9JWUZkY2JqZXlnd05ZcGZWTTZWVF84S2FRS3J5Wkdrc2hzYlBRU2k5cG9oMlpkTmVDTy1JZnZ4a0pzV1J5bFJnZ3Vka1dHaTVWbThCTFZJV1NISDUzV0t4dnBPV1A2N2tn?oc=5",
+      "summary": "福岡市長選 ”選挙無効”で新たに3件異議申し出受理  KBC九州朝日放送",
+      "date": "2026-11-30T18:28:00+09:00",
+      "date_display": "2026/11/30 18:28",
+      "sort_key": 1796030880.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "福岡市長選 再選挙に参政党が新開市議を擁立 - KBC九州朝日放送",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EVTFncE40MVBFNjBpNzdmSlhJUHNNNDlYQnVnV2ctWkNHRXFZZE9GYnFnS1d2SHVTMVJsc0VIQnE4amw3QUZzeXYxN2YwaUl3T3RUNWFrODQ4RlNFOFNlR1R5Sm9uVWJ1clJRV1Zn?oc=5",
+      "summary": "福岡市長選 再選挙に参政党が新開市議を擁立  KBC九州朝日放送",
+      "date": "2026-11-30T18:28:00+09:00",
+      "date_display": "2026/11/30 18:28",
+      "sort_key": 1796030880.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "群馬県知事選巡り元中学教諭の石田清人氏が出馬表明 共産系組織が擁立（産経新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92elg4MDdITnlWOXVIM0dXcDR0UWkwTXRYLUNndUppT2dyU1VncUFseTBXTVB3cExUU0dwbmw4RVR0d1EwbVhQRmxsVEZoc1VNRS1nUVBETUJMa1F5VjdxYnRISy1jRzZqUDdiSnFpNldLX0FVQTZLcUg3MnRWaUU?oc=5",
+      "summary": "群馬県知事選巡り元中学教諭の石田清人氏が出馬表明 共産系組織が擁立（産経新聞）  Yahoo!ニュース",
+      "date": "2026-11-30T18:20:30+09:00",
+      "date_display": "2026/11/30 18:20",
+      "sort_key": 1796030430.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "来春知事選の候補者擁立に向け石破前総理「進んでいる」 鳥取 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PSTRKYldxQldrU2tOUUJ1RS1GU3ZzbG1HSURJcFBXWVNHM2FzNHZnQzgwWW16RVdBdWQ1ZjFydl94cDRKZjYzeUhlTVR2aTNqMkJxdTFLRTRoWl9lRVI0?oc=5",
+      "summary": "来春知事選の候補者擁立に向け石破前総理「進んでいる」 鳥取  NHKニュース",
+      "date": "2026-11-30T18:18:13+09:00",
+      "date_display": "2026/11/30 18:18",
+      "sort_key": 1796030293.0
+    },
+    {
+      "source": "Yahoo!ニュース 国内",
+      "title": "文科相 昨年も官僚呼ぶパーティー",
+      "link": "https://news.yahoo.co.jp/pickup/6604584?source=rss",
+      "summary": "",
+      "date": "2026-11-30T18:10:02+09:00",
+      "date_display": "2026/11/30 18:10",
+      "sort_key": 1796029802.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "アンソロピック中核の豪データセンター計画、州が審査を延期 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHJSWXdSbnRBeDQ1Rk9DZXVBbjBDMWtBTmNQMVNEMFFMWmtaLWxBbjktcUxyTXkzeEwtYzl6TUNaT0JjVmVFczVXRTI5SjVKdUNXRHhwdTQyN0hON1NsNzNQWnNzejAwdVRsSjNqQURoN0VyeGdwOHdydDFzRzBoRjgxdk04TFEzSEI4?oc=5",
+      "summary": "アンソロピック中核の豪データセンター計画、州が審査を延期  Reuters",
+      "date": "2026-11-30T18:08:09+09:00",
+      "date_display": "2026/11/30 18:08",
+      "sort_key": 1796029689.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "アンソロピック中核の豪データセンター計画、州が審査を延期（ロイター） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DeDIySlZmdjRMcUNsYlRkakdyOWhTeloxTVM1dF9na2U5SVM2T3JoWlFQNzJGNTh1SV9UQkNCSVE4Sl9BTjhPRVB3SUhUYjk1NlRyLVUyVVpCekFzU2VpWDlZU0VSekp2ZmFBY0x6SDRqNE83S1Y0LUxWMFl1eGc?oc=5",
+      "summary": "アンソロピック中核の豪データセンター計画、州が審査を延期（ロイター）  Yahoo!ニュース",
+      "date": "2026-11-30T18:07:39+09:00",
+      "date_display": "2026/11/30 18:07",
+      "sort_key": 1796029659.0
+    },
+    {
+      "source": "Yahoo!ニュース 国内",
+      "title": "リタイア巡り慎重検討必要 宮内庁",
+      "link": "https://news.yahoo.co.jp/pickup/6604582?source=rss",
+      "summary": "",
+      "date": "2026-11-30T18:07:37+09:00",
+      "date_display": "2026/11/30 18:07",
+      "sort_key": 1796029657.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "島根県知事、事前了解は不要 島根原発2号機40年超運転で - 中国新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSmV2SDAtY2hrTTZ0aXNZVU9WV2pYZFI1UUNqamgzU25mSG1xRXV0bEROQ2JvbXJPMTU0b2pvaGZHdFVZS2lOeGo0dlJKU2tvbFhvRk1nekVzdw?oc=5",
+      "summary": "島根県知事、事前了解は不要 島根原発2号機40年超運転で  中国新聞デジタル",
+      "date": "2026-11-30T17:52:18+09:00",
+      "date_display": "2026/11/30 17:52",
+      "sort_key": 1796028738.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "参政が市議擁立 福岡市長選再選挙（時事通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRYko5blBHOUZCV2dYU0MxUWt1U3d4cXBHdXVZS1g2N1FXeHdFaVFoOWdONTBSSkhVLXNxWXRjMWM1RGlZTlMwa0p3TGk0UnV5QUlzU2daczFoeENneVBjbWNBN0hmQS1nR2VvRWtRaWFZR0VKNERrMC14NG1yb2M?oc=5",
+      "summary": "参政が市議擁立 福岡市長選再選挙（時事通信）  Yahoo!ニュース",
+      "date": "2026-11-30T17:51:03+09:00",
+      "date_display": "2026/11/30 17:51",
+      "sort_key": 1796028663.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "共産系新人が出馬表明 北海道知事選（時事通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNUNBbUZkODRyMkVvNG1oa3cxRHRWMVc5LWM1NUhHWDkxaUtNWWpJMlJuMmxGb18ycHBmeHpUaXVmS3BlTFlHU252TUlkSE5jTEZKenQzUGptRXpPQVI3eUNSdDVYMm1oRXpnT0x5ZVNXeUtIX0V1R1NmakhMYVE?oc=5",
+      "summary": "共産系新人が出馬表明 北海道知事選（時事通信）  Yahoo!ニュース",
+      "date": "2026-11-30T17:42:50+09:00",
+      "date_display": "2026/11/30 17:42",
+      "sort_key": 1796028170.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "共産、16年ぶり北海道知事選に独自候補擁立へ 元道労連事務局長の小室正範氏（75）が出馬表明 - HTB 北海道テレビ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jbmVCMWJ0WmotV3dodjltT1ZXMHJOQmtBcW04aDgxUDluQTBLY2lPVEU5amZVZC03VXJkeXhCbUU3TXFvajh2NmxSaDhNLXJ5ckFSMlczM21VZw?oc=5",
+      "summary": "共産、16年ぶり北海道知事選に独自候補擁立へ 元道労連事務局長の小室正範氏（75）が出馬表明  HTB 北海道テレビ",
+      "date": "2026-11-30T17:42:00+09:00",
+      "date_display": "2026/11/30 17:42",
+      "sort_key": 1796028120.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "北海道知事選挙 新人の小室正範氏が立候補表明 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FOUdIMGowX1dCQkxaV2xiUi1Rb3hXLTBMNGtNWDlLbVFaUEZWLVdROTFnMFdHQXlfYTBaSXlIYThWTHZDWEhhVlRDSjJoMWZUaThpcm1LakExd0lkUU1v?oc=5",
+      "summary": "北海道知事選挙 新人の小室正範氏が立候補表明  NHKニュース",
+      "date": "2026-11-30T17:41:11+09:00",
+      "date_display": "2026/11/30 17:41",
+      "sort_key": 1796028071.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "北海道知事選に小室正範氏が出馬表明 鈴木道政を批判、共産など支援（朝日新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FR0hrRjhsREdyZWJ5SWl1NlV3cVhoVFdTTllKUXVlZm1FTzltdkdlQmgwV19TbVd4OG1lUDhnWHpuZDBYY1dSRG8tN2ptZzlPUnowUXlNRzRUbkpINkFiTFJUYzVvSzRNS1VHMXRDYTFyai1KbEtiZGVFZGxKNk0?oc=5",
+      "summary": "北海道知事選に小室正範氏が出馬表明 鈴木道政を批判、共産など支援（朝日新聞）  Yahoo!ニュース",
+      "date": "2026-11-30T17:39:42+09:00",
+      "date_display": "2026/11/30 17:39",
+      "sort_key": 1796027982.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "27年の群馬県知事選、石田氏が立候補表明 群馬県労働組合会議議長 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EdjBRdUN2T3hJay1wa1FUdDJpSGFONG1aQkJtNmY3ekgzRzVvYUp2bFRtUHU0cXVzNzZkNXhyYkhIaWtOckQ5WGZRMW9tMnZxakhSckhzUnRPQ1ZxSzhQbEUzUWFrQ1dUNXozVQ?oc=5",
+      "summary": "27年の群馬県知事選、石田氏が立候補表明 群馬県労働組合会議議長  日本経済新聞",
+      "date": "2026-11-30T17:30:00+09:00",
+      "date_display": "2026/11/30 17:30",
+      "sort_key": 1796027400.0
+    },
+    {
+      "source": "Yahoo!ニュース 国内",
+      "title": "1日は季節外れの暖かさ 東京20℃",
+      "link": "https://news.yahoo.co.jp/pickup/6604569?source=rss",
+      "summary": "",
+      "date": "2026-11-30T17:08:52+09:00",
+      "date_display": "2026/11/30 17:08",
+      "sort_key": 1796026132.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "来春の北海道知事選 共産系・小室氏が出馬を表明（テレビ北海道） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdUVvS19kLXVpbVZnRVpnMDRBYjB0YjNIc0F6S0ZSSjNqQlhsdWlZR2tDTk9oQWY1M1IyNklhRDBnZWxlRWlLY0ZMV1JFSzNJSVNYdmRhem5MQjEzOEx1bHl4cmZHcWlhUDh0V1pfZUpmcVoyaVhjUUQ4VlVJQ2s?oc=5",
+      "summary": "来春の北海道知事選 共産系・小室氏が出馬を表明（テレビ北海道）  Yahoo!ニュース",
+      "date": "2026-11-30T17:02:21+09:00",
+      "date_display": "2026/11/30 17:02",
+      "sort_key": 1796025741.0
+    },
+    {
+      "source": "Google ニュース検索:市長選",
+      "title": "再選挙の福岡市長選 立候補した西脇寛樹氏が「無効」訴え異議申し出 「無効になれば没収された供託金240万円の返還を請求」 申し出は4件目 - 福岡TNCニュース",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1a2gtUkllWVJyTUYyc0ExYzFiaUNBMXNCZUVFN0p1bnYtRnYwM251ajZiQkxoY19TNHJ0alRZaUlDRXkyUnkwWndDaUh5OGVPczZLTkJ3RHF4UnRXMkM5R2M4WQ?oc=5",
+      "summary": "再選挙の福岡市長選 立候補した西脇寛樹氏が「無効」訴え異議申し出 「無効になれば没収された供託金240万円の返還を請求」 申し出は4件目  福岡TNCニュース",
+      "date": "2026-11-30T16:43:20+09:00",
+      "date_display": "2026/11/30 16:43",
+      "sort_key": 1796024600.0
+    },
+    {
+      "source": "Yahoo!ニュース 国内",
+      "title": "自民が高齢者定義見直し議論 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
+      "summary": "",
+      "date": "2026-11-30T16:41:12+09:00",
+      "date_display": "2026/11/30 16:41",
+      "sort_key": 1796024472.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "佐賀県知事選 2026 討論会 NHK特設スタジオで論戦 新幹線・県立大・教育子育て・物価高対策【再放送決定！】 - NHK",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kZ18za1lkdnF2Uk5sY2xwazhscnBYT2FPZTZ4cXotRGRhZGF4b2pLQ1JpSmotdWVqdG9XNkF1MjFNSms0SmFfSHRjU2M3Ymx1OXJ6R1pKZDZnSDV4bUZvUFNn?oc=5",
+      "summary": "佐賀県知事選 2026 討論会 NHK特設スタジオで論戦 新幹線・県立大・教育子育て・物価高対策【再放送決定！】  NHK",
+      "date": "2026-11-30T16:19:48+09:00",
+      "date_display": "2026/11/30 16:19",
+      "sort_key": 1796023188.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "国防・安全保障・外交常任委員会の副委員長であるヴー・ハイ・ハ氏は、ドンナイ市で有権者と面会した。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUNHQm13cVg4YU43d2lydjRLMktvZWo4TDllMENOUGpTdU81bzV1aHB2YWRuNmt6SmJLSElIS3B6Tzl5d1hoSXc0Xzl6d0dOekZLSzFXTTYtVXZhU2pZc1k3ckY3VG1BUHNnSlNKSUU4VENBSTgtdjdHZXpjTEtHa1pJRFpyQkk5MkV6QzZiZUNLbFJ2TXc2cXlZOGo0WU5zR1JkaHlzX182RWpla21ibTN2cXhRUzd6WjNfTmRobi1jbGxRZWZR?oc=5",
+      "summary": "国防・安全保障・外交常任委員会の副委員長であるヴー・ハイ・ハ氏は、ドンナイ市で有権者と面会した。  Vietnam.vn",
+      "date": "2026-11-30T16:19:40+09:00",
+      "date_display": "2026/11/30 16:19",
+      "sort_key": 1796023180.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "群馬 来年の統一地方選挙 4市町村議会で定数削減 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TcVNkOTZXcHNuT3FGZWVqbzdyOXU3MkJOS091d0VydmZXYTlLdW4wMURZNFhXVy1PbjU0ZkRYcTMtTG8wMmtTb0ZIOV9HTVhnbjVOMHZreFplZVRwamYw?oc=5",
+      "summary": "群馬 来年の統一地方選挙 4市町村議会で定数削減  NHKニュース",
+      "date": "2026-11-30T15:46:12+09:00",
+      "date_display": "2026/11/30 15:46",
+      "sort_key": 1796021172.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "【台湾統一地方選2026】民進党が高雄市長選で勝利、市議会も単独過半数 議長選と立法委員補選を巡る派閥攻防 - 風傳媒日本語版",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuOVJIaDE2MDcyMkM5UWJJTmZ1a1JrTThOdW95Rkw0Z2VHaXpVLVdkWXp3YnkxVWI4R29qV2plX3lHb3laMkpRak9peGV3TVRK?oc=5",
+      "summary": "【台湾統一地方選2026】民進党が高雄市長選で勝利、市議会も単独過半数 議長選と立法委員補選を巡る派閥攻防  風傳媒日本語版",
+      "date": "2026-11-30T15:08:00+09:00",
+      "date_display": "2026/11/30 15:08",
+      "sort_key": 1796018880.0
+    },
+    {
+      "source": "Google ニュース検索:知事",
+      "title": "【速報】2027年夏の群馬県知事選挙 石田清人氏が出馬へ 市民団体が擁立を発表 - 上毛新聞電子版",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZEZFTXlnR0NqbjlLYTEwRmNZQUZFbHNFMTVCamItVklTYms3SmV2R1JBTXhSUkRyREtrNWFPYTVGdzZaNFg3bTNpMk1UaElENkduYjd0X0NUQQ?oc=5",
+      "summary": "【速報】2027年夏の群馬県知事選挙 石田清人氏が出馬へ 市民団体が擁立を発表  上毛新聞電子版",
+      "date": "2026-11-30T15:08:00+09:00",
+      "date_display": "2026/11/30 15:08",
+      "sort_key": 1796018880.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "第16回公明党岐阜県本部大会。 : ブログ : 公明党 各務原市議会議員 遠藤雄一 - 公明党",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ2szS1VGbkNfb0gyRWFWOUR1anBVVkI2ZlJvWnhSS2Z1S3dXbUJFLXJ0QmlodlNmSUg0NENub00zS3lqVGJySjFFNk1QZWNOQVZhOXNTRTdxUEtCWmxBQ3ktT0tzVDBDR1hvZUJ5RXY2ang0M1RFd1paQTVXcWxqVlVmLXpYV01MLTg3Zno5dG1zVmRyQkxnV085RERIWUJDcDFLdGktRWhhSDIyT1hZZ08yeUFsZ0NMTFJnZmdYOGYzNU9HVmxZM3VnRWhXMU9fTGFPTVBEcnRCYzd3ZGlwR25Lb1NfVUpjckhmMU16ZmFkZjBnSk9uVmlhRS1hSlZTX2Y4M09GaU5tMVBEdU9XdA?oc=5",
+      "summary": "第16回公明党岐阜県本部大会。 : ブログ : 公明党 各務原市議会議員 遠藤雄一  公明党",
+      "date": "2026-11-30T14:26:20+09:00",
+      "date_display": "2026/11/30 14:26",
+      "sort_key": 1796016380.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "立候補に年齢制限、公職選挙法は「合憲」 2審も20代6人が敗訴 - 毎日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Yb2V0UmQ5MDBmdWV4VlhpbGhIeHZXRkRQdDVTeldZWE9rWWtXRnJjUjhhZWF6NExoM0N6aEtTbWliNVJ0SVZXc0dZdVNiQUlyTTRxVmotaW5ZS0VMbFVKYXlrbjcxR3B3?oc=5",
+      "summary": "立候補に年齢制限、公職選挙法は「合憲」 2審も20代6人が敗訴  毎日新聞",
+      "date": "2026-11-30T14:22:18+09:00",
+      "date_display": "2026/11/30 14:22",
+      "sort_key": 1796016138.0
+    },
+    {
+      "source": "Yahoo!ニュース 国内",
+      "title": "日中関係「改善すべき」45% 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604544?source=rss",
+      "summary": "",
+      "date": "2026-11-30T14:15:03+09:00",
+      "date_display": "2026/11/30 14:15",
+      "sort_key": 1796015703.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "「地方自治体におけるサイバーセキュリティ対策の強化を求める意見書」を提出しました！ - 選挙ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KSWpVZVk4QV9nNHRuQlN3UlBvd1RiNGhGM1MxeEw4Q1h1N0E5S3VDTHRUVDhPTzROb3dpdXJoWlZtZjNlUFhieE4yX3ZFTjg4V1g3dTVCb2RBcWVMR3c?oc=5",
+      "summary": "「地方自治体におけるサイバーセキュリティ対策の強化を求める意見書」を提出しました！  選挙ドットコム",
+      "date": "2026-11-30T13:38:38+09:00",
+      "date_display": "2026/11/30 13:38",
+      "sort_key": 1796013518.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "佐賀県知事選独自情勢調査 山口氏と吉田氏が横一線、5割が投票先未定（大濱崎卓真） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkVUMzBrX0pBd2ZBQWsyWVkzbXhWUk9lUzd6aXpFcXdVaVZiNnlrTVpRam12U2h1Z3ZkR05uTGJrX1Q3UUdXTFRZTWREWTBBVkM0WG9zVXZjVll3WGdyemVjWlZnRlVDbmRmbFRjdkVQbVk4YXRHb25LOERONzdIWjNudGJHcjV4?oc=5",
+      "summary": "佐賀県知事選独自情勢調査 山口氏と吉田氏が横一線、5割が投票先未定（大濱崎卓真） - エキスパート  Yahoo!ニュース",
+      "date": "2026-11-30T12:50:21+09:00",
+      "date_display": "2026/11/30 12:50",
+      "sort_key": 1796010621.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "スペインの首相は、保守派が議会で過半数を獲得したことを受け、敗北を認めた。 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdTVaVUhDX2FPcEFlM2lyeXA5RnR2TWgzeHJqaEpQNGN6dUVLUkNwXzBXWExKZUtvMXlGXzJoMU1OVVF0MktzZWwzRG04NnJuajdJa1NhS04tSWE4akpEaWhXVE1oT29tWWVocXpqU2hfMFBJWWJIREViQW5ROGpuMDdpcnJ5dUptRTd5LTV6SGpTcGh0aExhWkxxZHV5VTFUUy1hMmlR?oc=5",
+      "summary": "スペインの首相は、保守派が議会で過半数を獲得したことを受け、敗北を認めた。  Vietnam.vn",
+      "date": "2026-11-30T12:22:42+09:00",
+      "date_display": "2026/11/30 12:22",
+      "sort_key": 1796008962.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "【台湾統一地方選2026】民進党は勝ったのか、負けたのか 日韓メディアで異なる見方、共通の焦点は2028 年総統選と中国 - 風傳媒日本語版",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxMkFkRm5ocHRyOHg2UDNGdENoRWZXR1BsVHdfWFMtMVBsVHl0dlZzZmVhdE5tUkViMHBUU2p6Mm5BMkxzdGFMc0FRUUs4R3ly?oc=5",
+      "summary": "【台湾統一地方選2026】民進党は勝ったのか、負けたのか 日韓メディアで異なる見方、共通の焦点は2028 年総統選と中国  風傳媒日本語版",
+      "date": "2026-11-30T11:44:00+09:00",
+      "date_display": "2026/11/30 11:44",
+      "sort_key": 1796006640.0
+    },
+    {
+      "source": "Google ニュース検索:地方議会",
+      "title": "【愛知】「政治は皆さんの思いのバトンリレー」伊藤孝恵参議院議員が名古屋市で街頭演説 - 新・国民民主党",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rUldrRDNCQnJaM1MxdEpQcnh3bjNKWUNtVkl5SmRkbjFxNFZhOGlhV3A3cTl5bi1KMWJadGVydHdzVENOR004WnFkOGYyMjk4YWlYMW1QZE0zZk0?oc=5",
+      "summary": "【愛知】「政治は皆さんの思いのバトンリレー」伊藤孝恵参議院議員が名古屋市で街頭演説  新・国民民主党",
+      "date": "2026-11-30T11:35:32+09:00",
+      "date_display": "2026/11/30 11:35",
+      "sort_key": 1796006132.0
     },
     {
       "source": "Google ニュース検索:地方議会",
@@ -29,67 +578,13 @@
       "sort_key": 1796003100.0
     },
     {
-      "source": "Google ニュース検索:市長選",
-      "title": "福岡・古賀市長選、現職の田辺氏3選果たすも投票率は過去最低に｜NetIB-News - NET-IB NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mOER2Z0dUd3FTaTFxaklYRTduNEJvVDZFZkN4T0RHN3R0bm5zQVZwcnp2ZzIzdlVacmdRRXpJb0kzWW5PalRxQmtSVnA4S1gtTEE?oc=5",
-      "summary": "福岡・古賀市長選、現職の田辺氏3選果たすも投票率は過去最低に｜NetIB-News  NET-IB NEWS",
-      "date": "2026-11-30T10:30:00+09:00",
-      "date_display": "2026/11/30 10:30",
-      "sort_key": 1796002200.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "韓国・元京畿道知事の長男を拘束…元交際相手へのストーカー・暴行容疑 - AFPBB News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mM0VTRFZJMzVhQkxXXy0yaVVlOW5nakEzZlhERzktY3JfYnhiZndZRHdYY29sZjFlQzFmYWJwZ2hJNi1Ya3hsV29fek4xaURUTzAyM0QzOHVHaWE0STNIWjhVczE1WmhoT0Y5c3psMGItZ9IBVEFVX3lxTE9Qc3Z1V29faVlndWxqeGYxNkJpMDhOZ0lLWUIzZll3Z3pBWC1iT20wMW84V0YtanNEcklvTEFEdWdhNVN6c29hRnRvdDhoZkJWaGZjcQ?oc=5",
-      "summary": "韓国・元京畿道知事の長男を拘束…元交際相手へのストーカー・暴行容疑  AFPBB News",
-      "date": "2026-11-30T10:15:09+09:00",
-      "date_display": "2026/11/30 10:15",
-      "sort_key": 1796001309.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "愛知県犬山市長選 原氏が再選 新人の元兵庫県議破る：ニュース - 中日BIZナビ",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FSjh1cmI5Y05yLWpnOGVZb0phVjZXcEtKM3RzQ3J6dXpMVDBiVHBxYm1ITk45eEt3NHRIZWJ6N3pMYkxBZHc3dVZzTG0xaE5YTnp2RnVHeHhzczBpQ3Rn?oc=5",
-      "summary": "愛知県犬山市長選 原氏が再選 新人の元兵庫県議破る：ニュース  中日BIZナビ",
-      "date": "2026-11-30T10:02:00+09:00",
-      "date_display": "2026/11/30 10:02",
-      "sort_key": 1796000520.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "韓国・元京畿道知事の長男を拘束…元交際相手へのストーカー・暴行容疑（KOREA WAVE） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42OVQ4VVVSZUFaZFEzMEs5S080THhQNlExblI1OXFzRU9Ccl9jZExaTmZCOHo5cElmRVY4NHNPS19vTE1FbnhpeUVuTUhUT1k3SkI1WUxnUFlXaE8zT3g2SjA5MV9RX0hJdWd4ZkJ3MU1naWRYWmxneDFWUnpCdTg?oc=5",
-      "summary": "韓国・元京畿道知事の長男を拘束…元交際相手へのストーカー・暴行容疑（KOREA WAVE）  Yahoo!ニュース",
-      "date": "2026-11-30T09:42:15+09:00",
-      "date_display": "2026/11/30 09:42",
-      "sort_key": 1795999335.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "「民主主義が勝者だ」台北市長選で敗北の沈氏 台湾地方選は与党が勢力拡大 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MVkFVckQzSHRmOTYtNG5DNUktbnFiUEk5MllycWluVHloVHFBNDd2ZkxGa2Z6dUprOFVHZC02S0ZnaERDeTZBRk5Oa1hERUk4VGljeldiNWF5bExfUWR0N2ZUSEhFcmNkSUJVdk9UWUNBdnhGMU4zRDB4ZV9DUQ?oc=5",
-      "summary": "「民主主義が勝者だ」台北市長選で敗北の沈氏 台湾地方選は与党が勢力拡大  Reuters",
-      "date": "2026-11-30T09:34:47+09:00",
-      "date_display": "2026/11/30 09:34",
-      "sort_key": 1795998887.0
-    },
-    {
       "source": "Google ニュース検索:地方議会",
-      "title": "スペイン首相は議会選挙での敗北を認めた。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk9RQVVoSTNJUGgzRF9neUlaUXEtaVJSNTZra1JYMVp6em5jSzlvbnk4dGF0TndBNnRsVHA2aE83eUlyNEtzd3BtM21qY3Z2V1hhQnNMRmxJYUlpX2d6a2lfM0xfdXNBNEFBbjJsRHpjQmlPTUlseUxsYlo3b0hkcnhlSlA3Sk9YSHNOcHJLOTVDUE5QaXFrbA?oc=5",
-      "summary": "スペイン首相は議会選挙での敗北を認めた。  Vietnam.vn",
-      "date": "2026-11-30T09:28:21+09:00",
-      "date_display": "2026/11/30 09:28",
-      "sort_key": 1795998501.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "「民主主義が勝者だ」台北市長選で敗北の沈氏 台湾地方選は与党が勢力拡大（ロイター） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56aC13d29BZ2IwTU9fclpXYTJkQmJtVGtWV1MtZUxicGFQdmVCekgtZ3JBZ0NJU2VnYkFnMzF3UXVFT0U5eEdsN2V4U2pTRUc2RUJrVk1pVWRHN2IwRU1tRVByMGszSnozd0RiVUZRQXQ3c3BfNlI5SnVmZDRfOWc?oc=5",
-      "summary": "「民主主義が勝者だ」台北市長選で敗北の沈氏 台湾地方選は与党が勢力拡大（ロイター）  Yahoo!ニュース",
-      "date": "2026-11-30T09:00:37+09:00",
-      "date_display": "2026/11/30 09:00",
-      "sort_key": 1795996837.0
+      "title": "当選期数で旅費に2倍の格差…不可解な地方議会の海外視察、根底に「新人にはまだ早い」という発想か - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TRVdhMW90UExVRjRFRVJ5Q04yM054VGxtSUZta0lWTWp0Nl82MnRaQUxFck5CWl9zN013WDdFSHlOVURoTFZmQ3FfUQ?oc=5",
+      "summary": "当選期数で旅費に2倍の格差…不可解な地方議会の海外視察、根底に「新人にはまだ早い」という発想か  47NEWS",
+      "date": "2026-11-30T09:05:00+09:00",
+      "date_display": "2026/11/30 09:05",
+      "sort_key": 1795997100.0
     },
     {
       "source": "Google ニュース検索:地方議会",
@@ -110,60 +605,6 @@
       "sort_key": 1795995974.0
     },
     {
-      "source": "Google ニュース検索:知事",
-      "title": "〔飛島村〕愛知県知事選挙のお知らせ - 選挙ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vcmdsZ2dYRkpLcEd5SGx4QldzLWVULVpvYy14TEE1RzIzMDczLW04NlVGMjBZeVBSU0JWcWJ1b2pENlZDQ01zUmpzcV9jRm9GRU5hVXBPVWNmcDVjRDRn?oc=5",
-      "summary": "〔飛島村〕愛知県知事選挙のお知らせ  選挙ドットコム",
-      "date": "2026-11-30T08:38:17+09:00",
-      "date_display": "2026/11/30 08:38",
-      "sort_key": 1795995497.0
-    },
-    {
-      "source": "Yahoo!ニュース 国内",
-      "title": "空自の輸送機に長射程弾 導入へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
-      "summary": "",
-      "date": "2026-11-30T08:06:51+09:00",
-      "date_display": "2026/11/30 08:06",
-      "sort_key": 1795993611.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "県民の健康づくりに貢献 医師ら14人・1施設、功労者たたえる知事表彰の贈呈式 - 新潟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93ZmpLckpRbmg4Rmo2NjJEb1pWTDB2bFhCOUZQUzB6RW56MnNWZlJMajE4WEU2OThzSnFzMndiSWdJNkRjQ1JKNkVlZnQ3c2h5SERYb2VxWnlnMEFYQVE?oc=5",
-      "summary": "県民の健康づくりに貢献 医師ら14人・1施設、功労者たたえる知事表彰の贈呈式  新潟日報",
-      "date": "2026-11-30T08:00:00+09:00",
-      "date_display": "2026/11/30 08:00",
-      "sort_key": 1795993200.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "＜佐賀県知事選2026＞各政党、思惑が交錯 山口陣営、政党色を抑えた戦い 吉田陣営、保守政党推薦相次ぐ - 佐賀新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14a0NNVlZLWXd5eFNuMXVZd2RqNmdSYTMzQU1IYlUyR1kyLTY2Ml9jTFBaVl9kWXMyN3lkU1U5QU9fVG9VbVBpR3FxdXJzZGhDNWt0WXY3c2o3M3BnQkxIekVrOTA?oc=5",
-      "summary": "＜佐賀県知事選2026＞各政党、思惑が交錯 山口陣営、政党色を抑えた戦い 吉田陣営、保守政党推薦相次ぐ  佐賀新聞",
-      "date": "2026-11-30T07:27:42+09:00",
-      "date_display": "2026/11/30 07:27",
-      "sort_key": 1795991262.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "佐賀県知事選12月3日告示 自民分裂で現職と新人が激突へ - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrSDhjR05nZEpOYVR2c2M0ZFpBcmJiNGFkdmhNSFdMZTZkbW03TG54V2NCbjNGZWh1czA1UlZoWUlTZHlHVHVqa2NCWQ?oc=5",
-      "summary": "佐賀県知事選12月3日告示 自民分裂で現職と新人が激突へ  47NEWS",
-      "date": "2026-11-30T07:15:56+09:00",
-      "date_display": "2026/11/30 07:15",
-      "sort_key": 1795990556.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "［長崎県］政治資金収支とも増加 参院選、知事選で活発化 25年報告書公表 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mVTVkc1JwRXBvMTdmNWM1UV9mZl9wQXdIVTdxV3E0dHdFQXQ5RjIyT1FabEdwZFlYTWNqVUFEcURoRl9JMk1rdFJPWQ?oc=5",
-      "summary": "［長崎県］政治資金収支とも増加 参院選、知事選で活発化 25年報告書公表  47NEWS",
-      "date": "2026-11-30T07:15:34+09:00",
-      "date_display": "2026/11/30 07:15",
-      "sort_key": 1795990534.0
-    },
-    {
       "source": "Yahoo!ニュース 国内",
       "title": "秋篠宮さま 皇族の定年制に言及",
       "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
@@ -171,393 +612,6 @@
       "date": "2026-11-30T07:10:29+09:00",
       "date_display": "2026/11/30 07:10",
       "sort_key": 1795990229.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "＜佐賀県知事選2026＞各政党、思惑が交錯 山口陣営、政党色を抑えた戦い 吉田陣営、保守政党推薦相次ぐ - 佐賀新聞",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xNXQyNkFUazNyWWZfYXROWkJzaU9nWGZYVFNnWFlTTl95VDM0d0ZYWTA0VlctaDlTWjVNQm4tYmQ4RzNuSjlObzh5ZW9FYzJzVkdQT2Vn?oc=5",
-      "summary": "＜佐賀県知事選2026＞各政党、思惑が交錯 山口陣営、政党色を抑えた戦い 吉田陣営、保守政党推薦相次ぐ  佐賀新聞",
-      "date": "2026-11-30T07:00:00+09:00",
-      "date_display": "2026/11/30 07:00",
-      "sort_key": 1795989600.0
-    },
-    {
-      "source": "Yahoo!ニュース 国内",
-      "title": "文科相「辞任すべきだ」63% 毎日",
-      "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
-      "summary": "",
-      "date": "2026-11-30T06:56:46+09:00",
-      "date_display": "2026/11/30 06:56",
-      "sort_key": 1795989406.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "古謝知事、就任2カ月で8回上京 政府との連携深める 基地問題は前県政から転換、野党は負担増を懸念 - 沖縄タイムス社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtcURoZTNrUl9aTnI2V0UwTXNzaEVZM0pzeEk5Yy1ScTgtUmJSR3VfRlJkblZudWs3Z1I2d3J6cHRLZDdqNElLdW96M3VBYkFZcnQ5cHVhZVg4RVpjdUE?oc=5",
-      "summary": "古謝知事、就任2カ月で8回上京 政府との連携深める 基地問題は前県政から転換、野党は負担増を懸念  沖縄タイムス社",
-      "date": "2026-11-30T06:53:00+09:00",
-      "date_display": "2026/11/30 06:53",
-      "sort_key": 1795989180.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "写真：古謝知事、就任2カ月で8回上京 政府との連携深める 基地問題は前県政から転換、野党は負担増を懸念 - 沖縄タイムス社",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uYUdoWVFtWlZRT2FSUFhDbi1hQVdnY2t2Y1R6MzdIMk1ONEJJY1JmWmJ2aC02eENZWDFEUkpiU0dEc1hiSFhtQTAzUnl5eXYwT1gzZGJOSDg0ZlAtQ0tkdk9jYW9jUQ?oc=5",
-      "summary": "写真：古謝知事、就任2カ月で8回上京 政府との連携深める 基地問題は前県政から転換、野党は負担増を懸念  沖縄タイムス社",
-      "date": "2026-11-30T06:53:00+09:00",
-      "date_display": "2026/11/30 06:53",
-      "sort_key": 1795989180.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "佐賀県知事選12月3日告示 自民分裂で現職と新人が激突へ - 西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xS1lXRjlkb2gxbW1HX2V5RlRhZUVubENhRDZOZ1dVb0FxcFJ6U2xPU0V4dTlMSTFrT3ZNRnY0VnBYVll0bDRvd01jUGhybER5Q3czUkhn?oc=5",
-      "summary": "佐賀県知事選12月3日告示 自民分裂で現職と新人が激突へ  西日本新聞me",
-      "date": "2026-11-30T06:00:00+09:00",
-      "date_display": "2026/11/30 06:00",
-      "sort_key": 1795986000.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "［長崎県］政治資金収支とも増加 参院選、知事選で活発化 25年報告書公表 - 西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vWms2NDhUUFFlWG43aTk0UDJBOEhOOGV4ak5neF95UkRRc2F6ejZDYjJjNEJGVGwwNnRyLW1ycTh5NHVIcXU5Zzc0SlY2MVpiTTFsejRn?oc=5",
-      "summary": "［長崎県］政治資金収支とも増加 参院選、知事選で活発化 25年報告書公表  西日本新聞me",
-      "date": "2026-11-30T06:00:00+09:00",
-      "date_display": "2026/11/30 06:00",
-      "sort_key": 1795986000.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "優秀選手15人に知事表彰 県、技能五輪国際大会で - 中部経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WYkozRFFGejlXb1JfZ3BjTG5yVWlXV2xFWThLZU5zZUxwYmFiTGNWRFdReGFYU2NGcDVzU0FyQmRXbE1FazFVWHdfMHgwMHhNeUg3X25qdlVBenlkVU95Y0FWRmZrRkZwVmpfZGpyNm8weHc?oc=5",
-      "summary": "優秀選手15人に知事表彰 県、技能五輪国際大会で  中部経済新聞",
-      "date": "2026-11-30T05:00:00+09:00",
-      "date_display": "2026/11/30 05:00",
-      "sort_key": 1795982400.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "「私の年齢まで半世紀もある」古謝玄太知事、稲嶺恵一元知事が対談 沖縄の将来像語り合う - 琉球新報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvaWV3WHhxWWRmem5TSm9HMFlsN0RCNHBrNVFkRjRKbmZxN201U3hQdjlOclk1TW1UU3lSQ2xhZ2xJYl9JVEd1dXEtQ3ZqcmV1OVE0T05hNFdHQmxyM21pNA?oc=5",
-      "summary": "「私の年齢まで半世紀もある」古謝玄太知事、稲嶺恵一元知事が対談 沖縄の将来像語り合う  琉球新報デジタル",
-      "date": "2026-11-30T05:00:00+09:00",
-      "date_display": "2026/11/30 05:00",
-      "sort_key": 1795982400.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "世代超え語る 県政の課題 古謝玄太知事×稲嶺恵一元知事対談 - 琉球新報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tRzhQQjIwc1hfNERCNFlRcUdnWnNVYXhJcmJXNy1nRDVTVnA3anE4a1VGSXY1MmpER3dRajBIUTlvVUxMVlJaV3F2ZldiVEtfTWt3Y2d1dzdwOVZUeEJLaA?oc=5",
-      "summary": "世代超え語る 県政の課題 古謝玄太知事×稲嶺恵一元知事対談  琉球新報デジタル",
-      "date": "2026-11-30T05:00:00+09:00",
-      "date_display": "2026/11/30 05:00",
-      "sort_key": 1795982400.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "古謝玄太知事、稲嶺恵一元知事対談 基地問題 ベターな選択を 沖縄の将来像語る - 琉球新報デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5saVJXNl9Zb1FkRndEb19Da2UxZzJuMjJrbFdYa2l3OV9CUWVXRkw3YWZkZEROaVNuYUFkaGJoRE0zMVRBVFFyVFVCTm0yM1VXTFFUQjUzeWVEaHllUmVqanNR?oc=5",
-      "summary": "古謝玄太知事、稲嶺恵一元知事対談 基地問題 ベターな選択を 沖縄の将来像語る  琉球新報デジタル",
-      "date": "2026-11-30T05:00:00+09:00",
-      "date_display": "2026/11/30 05:00",
-      "sort_key": 1795982400.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "台湾の統一選結果巡り中国の報道官、「祖国統一阻めず」「独立勢力に打撃」…焦点だった台北市長選の投票率は７割超え - 読売新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53UFdtU3JtUUVUTEhhNEpYUDFwSl9mekdhN0lKVmxTUHM4eDkwRzNvZVktY0lCTEtYZFZvbFpXLVhzN1k3TTFVLXVQbkFBaTVtQWJhbGtpWElsYzRVT0owNUln?oc=5",
-      "summary": "台湾の統一選結果巡り中国の報道官、「祖国統一阻めず」「独立勢力に打撃」…焦点だった台北市長選の投票率は７割超え  読売新聞",
-      "date": "2026-11-30T05:00:00+09:00",
-      "date_display": "2026/11/30 05:00",
-      "sort_key": 1795982400.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "ガガウズ自治区の選挙が終了／投票率が30％を超えた - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFF0UEppM013NWxnWjZPdnp0c2ZlX3Jwc2RaUDZMemJtWlFNUkRZWGp0WWd0OUhMVEc1UWtYSzh6dEFYY2FHaGJVTHJSUzlYRnQtenVLX0tsUjhEV1FRWHlIUG90aXdFY0xDcUU5cm5VTkswQ3Z2Y2hOR0xtRTV3ck9nMDlZV2V3MzJSSWhvZHc2bDZCSGl4em9vSU5fTktVZlYtbWZZc2xTeTRtdDZWcGlJNUw?oc=5",
-      "summary": "ガガウズ自治区の選挙が終了／投票率が30％を超えた  Informat.ro",
-      "date": "2026-11-30T04:46:05+09:00",
-      "date_display": "2026/11/30 04:46",
-      "sort_key": 1795981565.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "知事動静＝２９日｜四国新聞WEB朝刊 - 四国新聞",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4MlRGVkhMNGNOeW0wWER2OWtoRVhXRXRBRVowb085WHlTNndDeDM5S2lHVnFCZ3hpdkFjU19sVEJ1elA1NDcwY2RJd2hvZXpWMDJ5RWY1MV9zSXRpekkweEdlUms1ZWV2VmNmOERqcE92YVFiRDJN0gF8QVVfeXFMTjF1SHVhMmt3SG5NeDh4Nkh0ZHRVcWI2R2pHV25iamR4a0JHLXRFVWpHR0xKaEM3ZllCWDRRU1dYejltTTNMX2lmd0l5RklrWEM4N2hxRTNOWjFKZ0dYSHRpaHFISVcyNENULW5GTE5EVmY0aW0wMmxlV1ZWTA?oc=5",
-      "summary": "知事動静＝２９日｜四国新聞WEB朝刊  四国新聞",
-      "date": "2026-11-30T04:02:19+09:00",
-      "date_display": "2026/11/30 04:02",
-      "sort_key": 1795978939.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "【独自】北海道知事選、共産系候補は小室氏 元道労連事務局長 - 北海道新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lbEpWTnNUcTcweTA5ZG4tdHN3SW05SU5CQVdYTTB3V2xFNnoxQkhMUF96dTJqQTVIR2w4SFJWS0pDRzN5QlJSQ2xRTXZDbEFjbWlCdHVyRTdKdw?oc=5",
-      "summary": "【独自】北海道知事選、共産系候補は小室氏 元道労連事務局長  北海道新聞デジタル",
-      "date": "2026-11-30T00:00:00+09:00",
-      "date_display": "2026/11/30 00:00",
-      "sort_key": 1795964400.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "【独自】北海道知事選、共産系候補は小室氏 元道労連事務局長 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsSkVPOFRBbFBOeFo5aHFMZUdUc3pOcWstN09lSGFBZXRoRVNGdno5dE5YQ1BVLWV1ZF9rNDRKcFEyNzdBb3Y3LUVFWQ?oc=5",
-      "summary": "【独自】北海道知事選、共産系候補は小室氏 元道労連事務局長  47NEWS",
-      "date": "2026-11-30T00:00:00+09:00",
-      "date_display": "2026/11/30 00:00",
-      "sort_key": 1795964400.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "熊本市長選振り返りなど掲載・・・週刊政治レポート1589号を発行｜くま経 フォトレポート - くまもと経済",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdG9tT01YZUQ3Y3hfNjBMdmZvYXI5MXowX1FDcjJRWXFsajdaUDdoYjI4ZmNLQUlwcTRfUEk1ZjRwR1ZvT3VJQ0dabUM1X01RRXl2UGtER0FzZk9pOHNjRjNGMjF6SV9hU1ZIeE9DMDBiVHg2WU94b1prWVlUSDBReVpSOTJ6cUwxWGdDOENObm5OSmFpZTFxWnpyZ2pzZUtNUUN5bUtDNWszSlBN?oc=5",
-      "summary": "熊本市長選振り返りなど掲載・・・週刊政治レポート1589号を発行｜くま経 フォトレポート  くまもと経済",
-      "date": "2026-11-29T23:34:08+09:00",
-      "date_display": "2026/11/29 23:34",
-      "sort_key": 1795962848.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "少数株ドットコム、地方議員の人数と報酬をテーマに読書会開催へ - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94RU5tVzBENHNkaXJoaTBfcDA4T1pGWlpMY0FKMjk2czBhcFl2enFfY2h0TF9HWDZITHNQZHh0cTJuY1FDWld3?oc=5",
-      "summary": "少数株ドットコム、地方議員の人数と報酬をテーマに読書会開催へ  Dellows News",
-      "date": "2026-11-29T23:30:01+09:00",
-      "date_display": "2026/11/29 23:30",
-      "sort_key": 1795962601.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "愛知・犬山市長選は現職の原氏が再選 新顔の小西氏を破る（朝日新聞） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRUpBeV9DUGlKY1JzZk5NU0NXZHBkVVpqS2tjcmdYYzA0N2QwTS1KSHdsNGVTSnFRYnNoZDRvZzZ0LW1tbFJKbXNSQXpLR2VCU2VtZkNKazB5VFRhVmh1ZzE3akVHaElaLVNOenlJRWttM2xERHJHeUtlMHhhMEU?oc=5",
-      "summary": "愛知・犬山市長選は現職の原氏が再選 新顔の小西氏を破る（朝日新聞）  Yahoo!ニュース",
-      "date": "2026-11-29T22:56:34+09:00",
-      "date_display": "2026/11/29 22:56",
-      "sort_key": 1795960594.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "愛知・犬山市長選は現職原氏が再選 首長選に立候補重ねる小西氏破る [愛知県] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaFZpdU9LV1hXVVZpQThlaF9HZnFYV25TVmNqbnVKMExxOGd5ckIxTlhEdUNndGVMV3FGYUMyVDlaYzdSQm1LSFcyVW5nMHVwVGJYVVpSaGNGYldhdFdEc1lRZmVPR05pc0NTQWZLel9FUkM4OU1MUFduTVR4cndGWENCVHBOUQ?oc=5",
-      "summary": "愛知・犬山市長選は現職原氏が再選 首長選に立候補重ねる小西氏破る [愛知県]  朝日新聞",
-      "date": "2026-11-29T22:56:34+09:00",
-      "date_display": "2026/11/29 22:56",
-      "sort_key": 1795960594.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "愛知・犬山市長選は現職の原氏が再選 新顔の小西氏を破る (朝日新聞) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZHWjZodDV4M05oUTRaeEM4NFFTQi1kVFlGRjVhNlpicG5jLWhiWHRUSnliaWJ3d0s5Y2VxMkxOSHNPZEZYLXBycXMyOUswbGpJVXhRdWFUUTNTc1Q2aUhEZWVZZ1RqUFJmYmJmWFRoUmt2YUVKbjctaE8zYXJVZF91NEJtdVBtVGN2NVh3?oc=5",
-      "summary": "愛知・犬山市長選は現職の原氏が再選 新顔の小西氏を破る (朝日新聞)  Yahoo!ニュース",
-      "date": "2026-11-29T22:56:34+09:00",
-      "date_display": "2026/11/29 22:56",
-      "sort_key": 1795960594.0
-    },
-    {
-      "source": "Yahoo!ニュース 国内",
-      "title": "政府 国内間通信監視へ検討本格化",
-      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
-      "summary": "",
-      "date": "2026-11-29T22:52:09+09:00",
-      "date_display": "2026/11/29 22:52",
-      "sort_key": 1795960329.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "斎藤知事－地元局が見た再選２年－ - TVer",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KcjZXVm9SV0JqeFNXRmhyRW5HUC1BNWVuREREdWFkNkhkSFNSWXdObmVOZ2NNOFZnb2dpdmxUR1FCa3pnZDJSZ3p6UQ?oc=5",
-      "summary": "斎藤知事－地元局が見た再選２年－  TVer",
-      "date": "2026-11-29T22:21:20+09:00",
-      "date_display": "2026/11/29 22:21",
-      "sort_key": 1795958480.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "成績 台東学童都知事杯（11月29日） - 東京新聞",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FZU4yNDgzeHdyZmRNSmM2eThlRENONHNpdFZhTkszQ1diS21MbUFsWmlaOGs5SnFmMUlFbHBxWURBc3pPOWNrWXpRMTlXNzNqRWtn?oc=5",
-      "summary": "成績 台東学童都知事杯（11月29日）  東京新聞",
-      "date": "2026-11-29T21:54:36+09:00",
-      "date_display": "2026/11/29 21:54",
-      "sort_key": 1795956876.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "信濃町•中野•山ノ内町合同支部大会 - 公明党",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQV25TVGI1a0NGcUQ0V09sVGQyWDJZY3FReVdXdTMyR3NqNXlhbF9fWkhmOXJmbWRWVm5sRWZkaFY0cEpVV2dsaFRpaHFnU0M4cWNSSy1KclZTYXNGdTNRZzJJaDdOVlVtY2xRZVZDTG5SUU9oS2xWNDIzY3o5clVYUC1URW80SGdpY25lNWhOSDF5SWs3b1ZJdVZGX2F1ZV82X0FmMzFkOEN0bnlTejJNVXhZZFRxQ0JwTHp2WjRvc0pub210T1Rla2pmM1REOXJqdWFGdTJNRzdscjFrRjh5UDFyUS1QUmVXRWJ4bWhIR0lWV1lsSDNuQnRQSExqeDE5MFFSUU9Oejd1TWpYbDZraS0wd1JyMFRjUXhHVXRIcWF2Q1U?oc=5",
-      "summary": "信濃町•中野•山ノ内町合同支部大会  公明党",
-      "date": "2026-11-29T21:25:42+09:00",
-      "date_display": "2026/11/29 21:25",
-      "sort_key": 1795955142.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "2027年４月の茅野市長選 現職の今井敦氏が立候補へ - 信濃毎日新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xel9jQ285cFRUWVNjVTZ6TTE3aUROSGRveDZJaHg1Nm5kNmFSenk0UDJfTFJZU1VoNHpxSGFUWWlZN3huSVhkWUJkWU9TUE1iZ2R3T2hCUWhCR2V3bDhVdlU3Zmx4SlR1UlREYl83QU0?oc=5",
-      "summary": "2027年４月の茅野市長選 現職の今井敦氏が立候補へ  信濃毎日新聞デジタル",
-      "date": "2026-11-29T21:25:00+09:00",
-      "date_display": "2026/11/29 21:25",
-      "sort_key": 1795955100.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "町議会解散のリコール成立、青森　板柳町、機能不全訴え - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrTGktXzlGbUdGTWpJc1hlYTV5ZlJuQ3Zaa2U2RTFkdTNLUF9LeDBlRVJFOGJqa2diRjNSQnptdFJUaExWMDBnZk9YTjVGNWpIWHhLdUc0RkdwcHJuay1PZjJlYThMWkpfUXktY0FDRdIBdEFVX3lxTE9jeW1KQjZNTkR1OGlYYTNXVHN6NTZpazhKenNzeEVRVVNXZGpjck1jd002NFBEUGJJYnJaYWFmVVZXUVROVDhiYjhwTDlTZllfRFY1Z0hNbEcxS1Z0Nk1Yc1E1Q0Uyb0lCVC1WbkRIM3FLTl8t?oc=5",
-      "summary": "町議会解散のリコール成立、青森　板柳町、機能不全訴え  Infoseek",
-      "date": "2026-11-29T20:38:53+09:00",
-      "date_display": "2026/11/29 20:38",
-      "sort_key": 1795952333.0
-    },
-    {
-      "source": "Yahoo!ニュース 国内",
-      "title": "内閣不支持率が支持率を逆転 毎日",
-      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
-      "summary": "",
-      "date": "2026-11-29T20:36:02+09:00",
-      "date_display": "2026/11/29 20:36",
-      "sort_key": 1795952162.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "混乱の町議会 リコール成立し解散 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tVEoxYjVTT0hVWE1jRW5IMlpHWENMV29tenFySHBmR2VmaUd6YlF2TWNpTTlhYzVWMnVvZllBaWw0WWRFOTBFbHIwSTlfR1hEWTJGdXRESDkxbGlLYVBJ?oc=5",
-      "summary": "混乱の町議会 リコール成立し解散  Yahoo!ニュース",
-      "date": "2026-11-29T20:25:32+09:00",
-      "date_display": "2026/11/29 20:25",
-      "sort_key": 1795951532.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "参政党 来年2月の愛知県知事選に初の候補者擁立の意向 神谷代表「参政党に政策協定できるような政策を地方でも進めてもらう」 - TVer",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WRTNQVmU2eXlsX2xGUmFuaU1nY1ZiRVVWVWdQV1FfV1U4N2Y0Y3hUVGxiTlVxLUg0U3FSaUhUTXJsY2dCWmtxeXI5OA?oc=5",
-      "summary": "参政党 来年2月の愛知県知事選に初の候補者擁立の意向 神谷代表「参政党に政策協定できるような政策を地方でも進めてもらう」  TVer",
-      "date": "2026-11-29T20:19:33+09:00",
-      "date_display": "2026/11/29 20:19",
-      "sort_key": 1795951173.0
-    },
-    {
-      "source": "Yahoo!ニュース 国内",
-      "title": "息子と血縁ないとわかり 頭真っ白",
-      "link": "https://news.yahoo.co.jp/pickup/6604448?source=rss",
-      "summary": "",
-      "date": "2026-11-29T20:04:03+09:00",
-      "date_display": "2026/11/29 20:04",
-      "sort_key": 1795950243.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "【動画】有権者への責任から議会での足跡を残すことまで - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGlVOUNpSHFRSDdZZkFSUEhqd056V2FPeC12YXFFenZ2VmRKWWM1a2FrMnpCLUR1bXhTNE02STA4WXU3eW4xd3NlT1hVNFZjVUdBUkIyVWZaMERGVjdYb2Y2dWV0Wkh0c1hTUWFTQVRmWWs5SElSZ2RTZHlqZ2R5QW9scUpWalU?oc=5",
-      "summary": "【動画】有権者への責任から議会での足跡を残すことまで  Vietnam.vn",
-      "date": "2026-11-29T19:41:18+09:00",
-      "date_display": "2026/11/29 19:41",
-      "sort_key": 1795948878.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "参政党の神谷宗幣代表、愛知県知事選挙への候補者擁立方針を明言「党員から『候補者を出したい』と強い要請」 - 中日新聞Web",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DekFJQ3Y5X0JSemRKNHhabW04YXN2OFJQNHV6MkU5THdHVnZEMEJERVp1NUltWXcwdHljYTQtenBSNzhpLTFGNzEzT2lGa3JKV3pYbA?oc=5",
-      "summary": "参政党の神谷宗幣代表、愛知県知事選挙への候補者擁立方針を明言「党員から『候補者を出したい』と強い要請」  中日新聞Web",
-      "date": "2026-11-29T19:24:16+09:00",
-      "date_display": "2026/11/29 19:24",
-      "sort_key": 1795947856.0
-    },
-    {
-      "source": "Google ニュース検索:知事",
-      "title": "参政党 来年2月の愛知県知事選に初の候補者擁立の意向 神谷代表「参政党に政策協定できるような政策を地方でも進めてもらう」（中京テレビＮＥＷＳ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZU1nd3daT0tDdVFNMVZmajdRLW00a2I3WnFEbm95YVRQdVhpZUdmTHROSG1uOE9oZ3pTclVwMW10bW1icEVFX2JJNl9leTF1ZndrTmFwVWFqOG1yYTVqeVhtYm95MTltMVQ3Uk1JN09FQm1PdGRlNVdvRTNFMUE?oc=5",
-      "summary": "参政党 来年2月の愛知県知事選に初の候補者擁立の意向 神谷代表「参政党に政策協定できるような政策を地方でも進めてもらう」（中京テレビＮＥＷＳ）  Yahoo!ニュース",
-      "date": "2026-11-29T19:09:00+09:00",
-      "date_display": "2026/11/29 19:09",
-      "sort_key": 1795946940.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "台北市長選で争った2人がお礼回り 再選の蒋氏は銀髪で登場 総統選にも言及／台湾（中央社フォーカス台湾） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vY3hHZTVpc3lSb1NJLVBMM09hWWtTVEEydkN0T0wzcVFvTUh2ZGdScmxoRlJKbWRHbmxBalp5N1VocGtaazRYX0R4dk16Z1JCakNxOWZfbHZpbUdwR19ZdGJpOHlRa3prNUJ5TXdMdVlNQUZ3dFg3b20xcHRFWFU?oc=5",
-      "summary": "台北市長選で争った2人がお礼回り 再選の蒋氏は銀髪で登場 総統選にも言及／台湾（中央社フォーカス台湾）  Yahoo!ニュース",
-      "date": "2026-11-29T19:02:54+09:00",
-      "date_display": "2026/11/29 19:02",
-      "sort_key": 1795946574.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "台湾地方選・識者談話：時事ドットコム - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZYmVDVmdEbWU0SzZ0bXlzd3RiZ1FfZ3NWblh6RXVvV2ZwVzBJMEN2OUhvU2dlNmdPNmkwUHNTd0J6OUExNkFhcnU3VkQ4N2V1Rmh6RmJTc0pmSEs3WlFOLXRDaw?oc=5",
-      "summary": "台湾地方選・識者談話：時事ドットコム  時事ドットコム",
-      "date": "2026-11-29T18:59:00+09:00",
-      "date_display": "2026/11/29 18:59",
-      "sort_key": 1795946340.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "台北市長選での民進党候補支持「洋流」を専門家分析 他県市に波及／台湾（中央社フォーカス台湾） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vcno1U1hjMUFwZmlrUDhnWEhCQkFSQzdQQnFxNmhRVzh1ZU1FV1hESlhfMDZlZ0x5c2FGVjYwTzVFTy02cnFyZTNleXpxaV94QzNXT1ZYdDk0eUloMDFXWGdkemFRUGx1Q25IdnBPbVRHekJ2WjUwR2dDOU15ZWc?oc=5",
-      "summary": "台北市長選での民進党候補支持「洋流」を専門家分析 他県市に波及／台湾（中央社フォーカス台湾）  Yahoo!ニュース",
-      "date": "2026-11-29T18:14:51+09:00",
-      "date_display": "2026/11/29 18:14",
-      "sort_key": 1795943691.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "福岡・古賀市長選、田辺一城氏が3選【最終得票、当選者略歴】 - 西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6TUZIN0tBMFd3eTF1aVVHb1F5SWZkQ3BEdjREdDU1Nk9mRUZkUmd4eVBCN2pPQjVDTW9paFRZTVNHdDJrc3lEdDFBUzdHRmttYTMxQURR?oc=5",
-      "summary": "福岡・古賀市長選、田辺一城氏が3選【最終得票、当選者略歴】  西日本新聞me",
-      "date": "2026-11-29T17:30:00+09:00",
-      "date_display": "2026/11/29 17:30",
-      "sort_key": 1795941000.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "クアンチ省の国会議員代表団は、第16期国会第2会期終了後、有権者と面会した。最終記事：すべての有権者の要望が解決に向けて具体的な宛先に届けられるようにする。 - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcGNyeFhtSUV2LWktY1pTX1hBUXBhMXVRZWlTV2Ribm9EcHI0U25sZDJxWDdYcVVhckpnVzJYUjByUGNiSENxSzhXNHF2Q3FLSElzLWxmcFkwRW40aTRDVlJKRU9USVVpekdaZGV4ZVd6bmxMNktyY2JSS0NnRGJNcTFuNk5ycmo1YUNsMlU3QUFsUWx0V1hhUDkyRzRycGtGbFVWWnhqU2p2dEpmRmRfUnpPaENWcW1LRGJKU0wzSWdGNGcyY1hCMXBKYUdNakQ1TFN6VDdtd3Q3aXJBOHBkQ2liSXBtUVlkNXViQ1FabGtlbEs0WE9fcEx3?oc=5",
-      "summary": "クアンチ省の国会議員代表団は、第16期国会第2会期終了後、有権者と面会した。最終記事：すべての有権者の要望が解決に向けて具体的な宛先に届けられるようにする。  Vietnam.vn",
-      "date": "2026-11-29T17:18:47+09:00",
-      "date_display": "2026/11/29 17:18",
-      "sort_key": 1795940327.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "中村知事 盤石の５選 愛媛県知事選挙振り返り - 愛媛新聞",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81cWR0N0VyN2RmTEVwbFRkUnF6aUhNcFdwZUc3RkU5N0ZtY3NhU3hNWE02dGNhc2o3LVg4VV9ERmxsdVdpX2tqaElDZkJQd0kwSk5IZWlUblBaS05LQ2RXUQ?oc=5",
-      "summary": "中村知事 盤石の５選 愛媛県知事選挙振り返り  愛媛新聞",
-      "date": "2026-11-29T16:45:43+09:00",
-      "date_display": "2026/11/29 16:45",
-      "sort_key": 1795938343.0
-    },
-    {
-      "source": "Google ニュース検索:市長選",
-      "title": "台湾民進党の沈伯洋氏、将来の総統候補か－台北市長選敗北でも存在感 - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFc1FXb2RydlZjeVM5WVl3dXQtOG03bUJVMDVNR0xfd3pTeHFPQjBIWnlKLUkybTR6dlgxbUlMQ0FTdXc0Ukp2akItbEkwVmw3dGJUNlA1Z29hSFBBMGxkcDNiWkczN0U?oc=5",
-      "summary": "台湾民進党の沈伯洋氏、将来の総統候補か－台北市長選敗北でも存在感  TBS NEWS DIG",
-      "date": "2026-11-29T15:21:36+09:00",
-      "date_display": "2026/11/29 15:21",
-      "sort_key": 1795933296.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "ガガウズ自治区は本日、首長を選出：アレクサンドル・ストヤノグロとフィオドル・ガガウズが第2回投票で対決／投票所は7:00から開設 - Informat.ro",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXprQm4wd0FqZ0tUck5RZkY2N3NCdVRpRWhxazNHUHdacDI0eWhfQzUyaXNkb2xLTEk5VG9pSmw5aXp2a2dtYTdXTXhSRHoxOERGU3JQenVsNXJ0LUtXOENLbUQzdHhZcFVUYUUzRHRfSWRmSjVweFprQmdHWW1nd1cteXFaYVg0VU9ZZXBqZnJJTFhmZmxvTzUyaC0tZzB4S1V5ZjlXbU00NzFTaUxRZlRzbi0wMDBJdWVKZ29xTkZ0T0JrRURCbXd4SEtJdw?oc=5",
-      "summary": "ガガウズ自治区は本日、首長を選出：アレクサンドル・ストヤノグロとフィオドル・ガガウズが第2回投票で対決／投票所は7:00から開設  Informat.ro",
-      "date": "2026-11-29T14:24:46+09:00",
-      "date_display": "2026/11/29 14:24",
-      "sort_key": 1795929886.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "総務省「地方議会活性化シンポジウム2026」に登壇！～AI活用と議員活動の新たな挑戦～｜ほぼ週... - 選挙ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03ZE42WVhMdUpRUG52eVZ1LTBSeFpLc3ViV2syTE5TdHRkcFNiWnBNT3QwU2FfT3VhM2pfWVpJUnJvdkxtMTFSWi00SDloZFh4TnFjSm1oWkx4dXdGT0E?oc=5",
-      "summary": "総務省「地方議会活性化シンポジウム2026」に登壇！～AI活用と議員活動の新たな挑戦～｜ほぼ週...  選挙ドットコム",
-      "date": "2026-11-29T13:13:14+09:00",
-      "date_display": "2026/11/29 13:13",
-      "sort_key": 1795925594.0
-    },
-    {
-      "source": "Google ニュース検索:地方議会",
-      "title": "住民投票でリコール成立、議会出直し選挙へ 青森の１万人の町で何が [青森県] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vUmw0Q2dDazhNa0FYZWNJRDF3aWlBSVRMWXRBRTRWbnpjR2dTUWZvcG51ZGZzMlBWWm1oTy04ckZPY2ZkWFNzb05DMVNYYk90bmZLeEFuNjBBOVhJSGpsSTl4RjJUdEk?oc=5",
-      "summary": "住民投票でリコール成立、議会出直し選挙へ 青森の１万人の町で何が [青森県]  朝日新聞",
-      "date": "2026-11-29T13:00:00+09:00",
-      "date_display": "2026/11/29 13:00",
-      "sort_key": 1795924800.0
     },
     {
       "source": "NHKニュース 政治",
@@ -666,60 +720,6 @@
       "date": "2026-08-07T17:17:00+09:00",
       "date_display": "2026/08/07 17:17",
       "sort_key": 1786090620.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "公的年金積立金 過去最高302兆円余 令和7年度決算",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199231000.html",
-      "summary": "公的年金の昨年度・令和7年度の決算がまとまり、厚生年金と国民年金の積立金の総額は、運用収益の増加や賃上げなどの影響で、過去最高の302兆円余りとなりました。",
-      "date": "2026-08-07T17:14:28+09:00",
-      "date_display": "2026/08/07 17:14",
-      "sort_key": 1786090468.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "福岡県議 現職アンケート 金銭授受「うわさ聞いた」半数近く",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198861000.html",
-      "summary": "福岡県議会の正副議長ポストをめぐり、金銭授受があったと指摘されている問題などについて、NHKがすべての現職の県議会議員を対象にアンケートを行った結果、金銭のやり取りについて「うわさを聞いたことがある」と答えたのは回答したうちの半数近い40人だったことが分かりました。",
-      "date": "2026-08-07T15:59:47+09:00",
-      "date_display": "2026/08/07 15:59",
-      "sort_key": 1786085987.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "拉致問題中学生サミット 解決に向けた発信を 官房長官",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199041000.html",
-      "summary": "北朝鮮による拉致問題について考える「中学生サミット」が、7日、東京都内で開かれ、木原官房長官は、問題の解決に向けて若い世代に積極的に発信してもらいたいと呼びかけました。",
-      "date": "2026-08-07T14:52:48+09:00",
-      "date_display": "2026/08/07 14:52",
-      "sort_key": 1786081968.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "熊本地震の被害を「激甚災害」に指定 自治体の復旧費用支援へ",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015198971000.html",
-      "summary": "熊本県で最大震度7を観測した今回の熊本地震について、政府は7日の持ち回り閣議で「激甚災害」に指定し、復旧にかかる自治体の費用について支援することを決めました。",
-      "date": "2026-08-07T14:47:12+09:00",
-      "date_display": "2026/08/07 14:47",
-      "sort_key": 1786081632.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "福岡 県が議員などの不当な要求から職員を守る条例案提出方針",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199151000.html",
-      "summary": "福岡県で県議会と県職員の関係が問題となる中、福岡県の服部知事は、議員などから不当な要求があった場合に職員を守るための条例案を来月開会する定例議会に提出する考えを示しました。",
-      "date": "2026-08-07T14:22:17+09:00",
-      "date_display": "2026/08/07 14:22",
-      "sort_key": 1786080137.0
-    },
-    {
-      "source": "NHKニュース 政治",
-      "title": "終戦の日の首相の靖国神社参拝「自身で適切に判断」 官房長官",
-      "link": "http://www3.nhk.or.jp/news/html/20260807/k10015199051000.html",
-      "summary": "今月15日の「終戦の日」をめぐり、木原官房長官は記者会見で、高市総理大臣が靖国神社に参拝するかどうかについては、本人が適切に判断すると説明しました。",
-      "date": "2026-08-07T12:59:09+09:00",
-      "date_display": "2026/08/07 12:59",
-      "sort_key": 1786075149.0
     }
   ]
 }
